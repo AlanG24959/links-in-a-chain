@@ -1,7 +1,20 @@
 #include <iostream>
+#include "src/list.h"
 
-#include "src/hello.hpp"
+using namespace std;
 
 int main() {
-  std::cout << hello() << std::endl;
+  LinkedList list;
+
+  Link* gold = new Link("Gold");
+  Link* silver = new Link("Silver");
+  Link* bronze = new Link("Bronze");
+
+  list.append(gold);
+  list.append(silver);
+  list.append(bronze);
+
+  list.traverse();
+
+  return 0;
 }
